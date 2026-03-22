@@ -118,3 +118,68 @@
     font-weight: 500;
     color: #2c3e50;
 }
+
+/* components/Navbar.css */
+
+.navbar-brand {
+    color: white !important;
+    font-size: 1.2rem;
+    font-weight: 600;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.nav-menu {
+    display: flex;
+    gap: 1rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+/* .nav-item {
+    list-style: none;
+} */
+
+.nav-link {
+    color: rgba(255, 255, 255, 0.8) !important;
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+    border-radius: 6px;
+    transition: all 0.2s;
+    white-space: nowrap;
+}
+
+.nav-link:hover {
+    color: white !important;
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.nav-link.active {
+    background: rgba(52, 152, 219, 0.2);
+    color: #3498db !important;
+    border-radius: 8px;
+    box-shadow: 0 0 15px rgba(52, 152, 219, 0.3);
+    border: 1px solid rgba(52, 152, 219, 0.3);
+}
+
+
+/* На телефоне тоже в ряд */
+@media (max-width: 768px) {
+    .navbar {
+        padding: 0.75rem 1rem;
+    }
+
+    .navbar-brand {
+        font-size: 1rem;
+    }
+
+    .nav-menu {
+        gap: 0.5rem;
+    }
+
+    .nav-link {
+        padding: 0.4rem 0.8rem;
+        font-size: 0.9rem;
+    }
+}

@@ -1,42 +1,36 @@
 // components/Navbar.jsx
-import React, { useState } from 'react';
+import React from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import 'bootstrap/dist/css/bootstrap.css';
-import './Navbar.css'; // We'll create this
+import './Navbar.css';
 
 const Navbar = () => {
     const location = useLocation();
-    // const [isMenuOpen, setIsMenuOpen] = useState(false);
 
-    // Define your navigation items
     const navItems = [
         { path: '/', name: 'Sales' },
         { path: '/dashboard', name: 'Raw Data' },
     ];
 
     return (
-        <nav className="navbar navbar-expand-lg sticky-top">
-            <div className="container">
+        <nav className="navbar sticky-top">
+            <div className="container-fluid">
                 <Link className="navbar-brand" to="/">
-                    <span className="brand-text">Walmart Sales</span>
+                    Walmart Sales
                 </Link>
 
-
-                <div className="collapse navbar-collapse justify-content-start" id="navbarNav">
-                    <ul className="navbar-nav mb-2 mb-lg-0">
-                        {navItems.map((item) => (
-                            <li className="nav-item text-center" key={item.path}>
-                                <Link
-                                    className={`nav-link ${location.pathname === item.path ? 'active' : ''}`}
-                                    to={item.path}
-                                >
-
-                                    <span className="nav-text text-white">{item.name}</span>
-                                </Link>
-                            </li>
-                        ))}
-                    </ul>
-                </div>
+                <ul className="nav-menu">
+                    {navItems.map((item) => (
+                        <li className="nav-item" key={item.path}>
+                            <Link
+                                className={`nav-link ${location.pathname === item.path ? 'active' : ''}`}
+                                to={item.path}
+                            >
+                                {item.name}
+                            </Link>
+                        </li>
+                    ))}
+                </ul>
             </div>
         </nav>
     );

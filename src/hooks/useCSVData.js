@@ -46,7 +46,6 @@ export const useCSVData = () => {
                     const rowsArray = [];
                     const valuesArray = [];
 
-                    console.log("PORN: ", results.data);
 
                     results.data.map((d) => {
                         rowsArray.push(Object.keys(d));
